@@ -328,34 +328,8 @@ a.email-pill[href]:hover .at { color: inherit; }
   color: var(--ink);
 }
 
-.intro {
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 44px;
-  align-items: center;
-  margin-top: 40px;
-}
-.intro-photo {
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--radius);
-  aspect-ratio: 4 / 5;
-  background: var(--surface-2);
-}
-.intro-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
-.photo-placeholder {
-  position: absolute;
-  inset: 0;
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  font-size: 12px;
-  color: var(--faint);
-}
-.photo-missing img { display: none; }
-.photo-missing .photo-placeholder { display: flex; }
+.intro { margin-top: 40px; }
+.intro-bio { max-width: 760px; }
 .intro-bio p { margin: 0 0 14px; font-size: 16.5px; }
 .contact-list { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; }
 
@@ -1225,7 +1199,6 @@ kbd {
   .nav-actions { margin-left: auto; }
 
   .hero-traj { width: 40%; opacity: 0.8; }
-  .intro { grid-template-columns: 200px 1fr; gap: 32px; }
   .bento { grid-template-columns: 1fr 1fr; grid-template-rows: 280px 190px 190px; }
   .tile-big { grid-column: span 2; grid-row: auto; }
 
@@ -1238,8 +1211,7 @@ kbd {
   .container, .nav-inner { padding: 0 18px; }
   .hero { padding-top: 40px; }
   .hero-traj { display: none; }
-  .intro { grid-template-columns: 1fr; gap: 22px; margin-top: 28px; }
-  .intro-photo { max-width: 240px; }
+  .intro { margin-top: 28px; }
   .intro-bio p { font-size: 16px; }
 
   .bento { grid-template-rows: 220px 150px 150px; gap: 10px; }
